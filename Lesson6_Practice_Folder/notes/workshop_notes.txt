@@ -1,0 +1,10 @@
+This folder is for practicing MATLAB file and folder commands.
+
+Try:
+pwd
+ls
+dir
+cd
+mkdir
+exist
+fullfile

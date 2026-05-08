@@ -1,0 +1,3 @@
+This folder stores output files created during practice.
+
+Students can create new files here after learning write functions.
